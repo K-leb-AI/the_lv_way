@@ -1,3 +1,10 @@
+<<<<<<< HEAD
+=======
+# the_lv_way
+
+Liora Vita Way website refurbishment
+
+>>>>>>> 6503a53 (Initial finished product)
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
