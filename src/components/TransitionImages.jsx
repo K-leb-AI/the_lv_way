@@ -30,7 +30,14 @@ const TransitionImages = () => {
         </div>
         <div className="col-span-1 row-span-1 bg-white shadow-lg rounded-[20px] px-8 py-6 flex flex-col justify-center items-center">
           <p className="text-sm text-center text-fg-2">We have worked with</p>
-          <CountUp end={100} duration={10} suffix="+" redraw={true}>
+          <CountUp
+            start={0}
+            end={100}
+            duration={10}
+            delay={0}
+            suffix="+"
+            redraw={true}
+          >
             {({ countUpRef }) => (
               <div className="flex">
                 <span
