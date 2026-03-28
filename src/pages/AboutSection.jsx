@@ -78,7 +78,7 @@ const AboutSection = () => {
         scrollTrigger: {
           trigger: ".about-section",
           start: "top 30%",
-          end: "15% 30%",
+          end: "20% 30%",
           // markers: true,
           scrub: !isMobile,
         },
@@ -92,8 +92,8 @@ const AboutSection = () => {
       duration: 1,
       scrollTrigger: {
         trigger: ".about-section",
-        start: "20% 35%",
-        end: "40% 35%",
+        start: "40% 35%",
+        end: "60% 35%",
         // scrub: true,
         // markers: true,
       },
@@ -113,10 +113,7 @@ const AboutSection = () => {
   });
 
   return (
-    <section
-      className="min-h-screen bg-white pt-0 about-section pb-40 px-10 lg:px-70 z-80 top-0"
-      id="about"
-    >
+    <section className="min-h-screen bg-white pt-0 md:pt-20 about-section pb-40 px-10 lg:px-70 z-80 top-0">
       <div className="mt-20 grid grid-cols-2">
         <div className="flex flex-col justify-center col-span-2 md:col-span-1">
           <h1 className="text-5xl font-bold about-title">

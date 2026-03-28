@@ -75,10 +75,10 @@ const HeroSection = () => {
       id="home"
     >
       <div className="w-full flex flex-col items-center">
-        <h1 className="mt-80 md:mt-50 md:text-[65px] text-5xl leading-12 md:leading-22 font-bold text-center first-title overflow-hidden">
+        <h1 className="mt-80 md:mt-50 md:text-[58px] text-5xl leading-12 md:leading-22 font-bold text-center first-title overflow-hidden">
           Your Business <br />
         </h1>
-        <h1 className="md:text-[65px] text-5xl leading-12 md:leading-25 font-bold text-center second-title overflow-hidden pb-8 text-accent">
+        <h1 className="md:text-[58px] text-5xl leading-12 md:leading-25 font-bold text-center second-title overflow-hidden pb-8 text-accent">
           Artistically Designed
         </h1>
         <p className="text-center w-full md:w-1/2 mt-6 text-fg-2 title-paragraph overflow-hidden">
